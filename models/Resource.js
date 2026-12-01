@@ -1,4 +1,4 @@
-class Resource {
+    class Resource {
     constructor(name, location, description, owner) {
         this.name = name;
         this.location = location;

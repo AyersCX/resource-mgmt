@@ -22,5 +22,11 @@
     "body-parser": "^2.4.0",
     "express": "^5.3.0",
     "fs": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "audit": "^0.0.6",
+    "fix": "^0.0.6",
+    "jest": "^29.7.0",
+    "npm": "^12.2.3"
   }
 }
